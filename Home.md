@@ -1,0 +1,25 @@
+# SPRINTS
+
+## Sprint 3 - Nov 6 - Nov 12, 2016
+
+[Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%203%20-%20Nov%206%20-%20%20Nov%2012%20-%20Planning.pptx)
+
+## Sprint 2 - Oct 29 - Nov 5, 2016
+
+[Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%202%20-%20Oct%2029%20-%20Nov%205%20-%20Planning.pptx)
+
+[Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%202%20-%20Oct%2029%20-%20Nov%205%20-%20Review.pptx)
+
+## Sprint 1 - Oct 3 - Oct 28, 2016
+
+[Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%201%20-%20Oct%203-28.pptx)
+
+# TECHNICAL BACKLOG
+
+[Technical Backlog](https://github.com/andrewferlitsch/epipog/blob/master/sprints/technical%20backlog.xlsx)
+
+# METHODOLOGY
+
+[Process Methodology](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Methodology.pptx)
+
+
