@@ -4,6 +4,8 @@
 
 [Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%203%20-%20Nov%206%20-%20%20Nov%2012%20-%20Planning.pptx)
 
+[Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%203%20-%20Nov%206%20-%20%20Nov%2012%20-%20Review.pptx)
+
 ## Sprint 2 - Oct 29 - Nov 5, 2016
 
 [Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%202%20-%20Oct%2029%20-%20Nov%205%20-%20Planning.pptx)
