@@ -26,11 +26,15 @@ Completed Story Points: 6
 
 [Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%202%20-%20Oct%2029%20-%20Nov%205%20-%20Review.pptx)
 
+Completed Story Points: Not Tracked
+
 ## Sprint 1 - Oct 3 - Oct 28, 2016
 
-No Planning
+Planning: N/A
 
 [Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%201%20-%20Oct%203-28.pptx)
+
+Completed Story Points: Not Tracked
 
 # TECHNICAL BACKLOG
 
