@@ -8,6 +8,10 @@
 
 [Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%205%20-%20Nov%2020%20-%20%20Nov%2026%20-%20Planning.pptx)
 
+[Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%205%20-%20Nov%2020%20-%20%20Nov%2026%20-%20Review.pptx)
+
+Completed Story Points: 7
+
 ## Sprint 4 - Nov 13 - Nov 19, 2016
 
 [Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%204%20-%20Nov%2013%20-%20%20Nov%2019%20-%20Planning.pptx)
