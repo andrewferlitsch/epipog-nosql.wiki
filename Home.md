@@ -6,7 +6,9 @@
 
 [Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%206%20-%20Nov%2027%20-%20Dec%203%20-%20Review.pptx)
 
-Completed Story Points: 3.5
+Completed Story Points: 3.
+
+Test Cases Executed: 330
 
 ## Sprint 5 - Nov 20 - Nov 26, 2016
 
