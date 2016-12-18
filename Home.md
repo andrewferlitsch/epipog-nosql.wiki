@@ -1,14 +1,24 @@
 # SPRINTS
 
+## Sprint 7 - Dec 4 - Dec 10, 2016
+
+[Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%207%20-%20Dec%204%20-%20Dec%2010%20-%20Planning.pptx)
+
+[Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%207%20-%20Dec%204%20-%20Dec%2010%20-%20Review.pptx)
+
+Completed Story Points: 4
+
+Test Cases Executed: 1340
+
 ## Sprint 6 - Nov 27 - Dec 3, 2016
 
 [Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%206%20-%20Nov%2027%20-%20Dec%203%20-%20Planning.pptx)
 
 [Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%206%20-%20Nov%2027%20-%20Dec%203%20-%20Review.pptx)
 
-Completed Story Points: 3.
+Completed Story Points: 3.5
 
-Test Cases Executed: 330
+Test Cases Executed: 1320
 
 ## Sprint 5 - Nov 20 - Nov 26, 2016
 
