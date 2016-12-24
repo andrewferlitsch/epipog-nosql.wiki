@@ -8,7 +8,7 @@
 
 Completed Story Points: 4
 
-Test Cases Executed: 13XX
+Test Cases Executed: 1408
 
 ## Sprint 7 - Dec 4 - Dec 10, 2016
 
