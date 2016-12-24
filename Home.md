@@ -1,5 +1,7 @@
 # SPRINTS
 
+## Sprint 8 - Dec 11 - Dec 17, 2016
+
 ## Sprint 7 - Dec 4 - Dec 10, 2016
 
 [Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%207%20-%20Dec%204%20-%20Dec%2010%20-%20Planning.pptx)
