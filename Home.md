@@ -1,4 +1,5 @@
 # Epipog NoSQL Data Pipeline / Database - Agile Methodology with Scrum
+* Sprint Planning & Review
 * Product Backlog with User Stories
 * Track Technical Debt
 * Test Driven Development
