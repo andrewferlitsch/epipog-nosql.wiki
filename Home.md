@@ -1,4 +1,4 @@
-# SPRINTS
+# SPRINTS - Agile Methodology with Scrum
 
 ## Sprint 8 - Dec 11 - Dec 17, 2016
 
@@ -70,9 +70,17 @@ Planning: N/A
 
 Completed Story Points: Not Tracked
 
-# TECHNICAL BACKLOG
+# TECHNICAL DEBT
 
 [Technical Backlog](https://github.com/andrewferlitsch/epipog/blob/master/sprints/technical%20backlog.xlsx)
+
+# PRODUCT BACKLOG
+
+* Collections are internally index with auto increment 
+* Collections can be index : non-unique
+* Collections can be index : unique
+* Selects can be sorted
+* Select can be filtered with where clause
 
 # METHODOLOGY
 
