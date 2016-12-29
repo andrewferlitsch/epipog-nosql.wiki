@@ -1,4 +1,10 @@
-# SPRINTS - Agile Methodology with Scrum
+# Epipog NoSQL Data Pipeline / Database - Agile Methodology with Scrum
+* Product Backlog with User Stories
+* Track Technical Debt
+* Test Driven Development
+* OOP Design Methodology
+
+# SPRINTS
 
 ## No Sprint (Holiday Vacation) - Dec. 18 - Dec. 24, 2016
 
