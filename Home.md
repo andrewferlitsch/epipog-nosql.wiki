@@ -1,5 +1,7 @@
 # SPRINTS - Agile Methodology with Scrum
 
+## No Sprint (Holiday Vacation) - Dec. 18 - Dec. 24, 2016
+
 ## Sprint 8 - Dec 11 - Dec 17, 2016
 
 [Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%208%20-%20Dec%2011%20-%20Dec%2017%20-%20Planning.pptx)
@@ -72,7 +74,7 @@ Completed Story Points: Not Tracked
 
 # TECHNICAL DEBT
 
-[Technical Backlog](https://github.com/andrewferlitsch/epipog/blob/master/sprints/technical%20backlog.xlsx)
+[Technical Debt](https://github.com/andrewferlitsch/epipog/blob/master/sprints/technical%20backlog.xlsx)
 
 # PRODUCT BACKLOG
 
