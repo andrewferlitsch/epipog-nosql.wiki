@@ -7,6 +7,14 @@
 
 # SPRINTS
 
+## Sprint 9 - Dec 25 - Dec 31, 2016
+
+[Planning]()
+
+[Review]()
+
+Completed Story Points: 6
+
 ## No Sprint (Holiday Vacation) - Dec. 18 - Dec. 24, 2016
 
 ## Sprint 8 - Dec 11 - Dec 17, 2016
