@@ -15,7 +15,7 @@
 
 Completed Story Points: 6
 
-Test Cases Executed: 1408
+Test Cases Executed: 1609
 
 ## No Sprint (Holiday Vacation) - Dec. 18 - Dec. 24, 2016
 
