@@ -9,11 +9,13 @@
 
 ## Sprint 9 - Dec 25 - Dec 31, 2016
 
-[Planning]()
+[Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%209%20-%20Dec%2025%20-%20Dec%2031%20-%20Planning.pptx)
 
-[Review]()
+[Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%209%20-%20Dec%2025%20-%20Dec%2031%20-%20Review.pptx)
 
 Completed Story Points: 6
+
+Test Cases Executed: 1408
 
 ## No Sprint (Holiday Vacation) - Dec. 18 - Dec. 24, 2016
 
