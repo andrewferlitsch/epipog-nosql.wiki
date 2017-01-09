@@ -7,6 +7,16 @@
 
 # SPRINTS
 
+## Sprint 10 - Jan 1 - Jan 7, 2017
+
+[Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%2010%20-Jan%201%20-%20Jan%207%20-%20Planning.pptx)
+
+[Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%2010%20-Jan%201%20-%20Jan%207%20-%20Review.pptx)
+
+Completed Story Points: 2.5
+
+Test Cases Executed: 1645
+
 ## Sprint 9 - Dec 25 - Dec 31, 2016
 
 [Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%209%20-%20Dec%2025%20-%20Dec%2031%20-%20Planning.pptx)
