@@ -9,9 +9,13 @@
 
 ## Sprint 11 - Jan 8 - Jan 14, 2017
 
-[Planning]
+[Planning](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%2011%20-Jan%208%20-%20Jan%2014%20-%20Planning.pptx)
 
-[Review]
+[Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%2011%20-Jan%208%20-%20Jan%2014%20-%20Review.pptx)
+
+Completed Story Points: 2
+
+Test Cases Executed: 16XX
 
 ## Sprint 10 - Jan 1 - Jan 7, 2017
 
